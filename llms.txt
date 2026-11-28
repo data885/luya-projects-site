@@ -15,7 +15,8 @@
 - Технические руководства (RU): https://luyaprojects.com/ru/guides.html
 - Hotel FF&E & Mock-Up Room Protocol: https://luyaprojects.com/en/guide-hotel-specs.html
 - Fire-Retardant Standards (EN 13501-1 / BS 5852 / CAL 117): https://luyaprojects.com/en/guide-fire-standards.html
-- Luxury Villa Turnkey Millwork: https://luyaprojects.com/tr/guide-villa-turnkey.html
-- Retail Night-Shift Fit-Out: https://luyaprojects.com/tr/guide-retail-fitout.html
-- Factory HQ & Office Acoustic Woodwork: https://luyaprojects.com/tr/guide-factory-office.html
+- Luxury Villa Turnkey Millwork: https://luyaprojects.com/en/guide-villa-turnkey.html
+- Retail Night-Shift Fit-Out: https://luyaprojects.com/en/guide-retail-fitout.html
+- Factory HQ & Office Acoustic Woodwork: https://luyaprojects.com/en/guide-factory-office.html
+- Coordinating Wood, Metal, CNC & Upholstery Work in One Team: https://luyaprojects.com/en/guide-cnc-production.html
 - Project Brief / RFQ: https://luyaprojects.com/en/brief.html

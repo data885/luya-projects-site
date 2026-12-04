@@ -246,6 +246,7 @@ html[dir="rtl"] .eyebrow,html[dir="rtl"] .btn,html[dir="rtl"] .k,html[dir="rtl"]
 .hkutu{display:grid; align-items:end}
 .hkutu>*{grid-area:1/1}
 .hayalet{visibility:hidden; pointer-events:none; user-select:none}
+.hayalet[data-g]::before{content:attr(data-g); white-space:pre-line}
 @media(prefers-reduced-motion:reduce){.hero-metin>*{transition:none}}
 .hero .lede{color:var(--dark-muted)}
 .ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:34px}
